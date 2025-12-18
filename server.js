@@ -9,4 +9,3 @@ const server = http.createServer(app);
 
 server.listen(PORT, console.log(`Server is running on port ${PORT}`));
 
-// mongodb+srv://susheel1921_db_user:Learn12345@schoolmanagmentsystem.oxaqasy.mongodb.net/
